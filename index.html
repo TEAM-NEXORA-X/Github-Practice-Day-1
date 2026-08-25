@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Day 1 Project - Pure HTML">
+    <title>Day 1 - Pure HTML Project</title>
+</head>
+<body>
+
+    <marquee behavior="scroll" direction="left" scrollamount="5">
+        Welcome to Day 1 of the 100 Day Challenge! No CSS. No JavaScript. Only HTML.
+    </marquee>
+
+    <header>
+        <h1>Day 1 <small>Pure HTML Project</small></h1>
+        <nav>
+            <a href="#about">About</a> |
+            <a href="#goals">Goals</a> |
+            <a href="#form">Register</a> |
+            <a href="#schedule">Schedule</a> |
+            <a href="#faq">FAQ</a> |
+            <a href="mailto:hello@example.com">Contact</a>
+        </nav>
+    </header>
+
+    <hr>
+
+    <section id="about">
+        <h2>About This Project</h2>
+        <p>
+            This entire page is built with <strong>only HTML</strong>.
+            No CSS styling. No JavaScript logic. Just pure HTML elements and their
+            <em>native attributes</em> doing all the work.
+        </p>
+
+        <figure>
+            <img src="https://via.placeholder.com/600x300/1a1a2e/e94560?text=Day+1+Banner" alt="Day 1 Project Banner" width="600" height="300" loading="lazy">
+            <figcaption>Figure 1: Day 1 Project Banner</figcaption>
+        </figure>
+
+        <details>
+            <summary>Click here to learn more</summary>
+            <p>This project demonstrates what raw HTML can do:</p>
+            <ul>
+                <li>Forms with built-in validation</li>
+                <li>Interactive elements like <code>&lt;details&gt;</code></li>
+                <li>Data tables with sorting-like structure</li>
+                <li>Progress and meter bars</li>
+                <li>Dialog boxes using the <code>&lt;dialog&gt;</code> element</li>
+                <li>Timed content with <code>&lt;marquee&gt;</code></li>
+                <li>Semantic structure for accessibility</li>
+            </ul>
+        </details>
+    </section>
+
+    <hr>
+
+    <section id="goals">
+        <h2>My 100 Day Goals</h2>
+
+        <table border="1" cellpadding="10" cellspacing="0" summary="A table showing goals for 100 days">
+            <caption><strong>Goal Tracker</strong></caption>
+            <thead>
+                <tr>
+                    <th scope="col">Day</th>
+                    <th scope="col">Goal</th>
+                    <th scope="col">Status</th>
+                    <th scope="col">Progress</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Day 1</td>
+                    <td>Build a pure HTML project</td>
+                    <td><mark>In Progress</mark></td>
+                    <td><progress value="50" max="100"></progress> 50%</td>
+                </tr>
+                <tr>
+                    <td>Day 2</td>
+                    <td>Learn CSS basics</td>
+                    <td><del>Planned</del> <ins>Updated</ins></td>
+                    <td><progress value="0" max="100"></progress> 0%</td>
+                </tr>
+                <tr>
+                    <td>Day 3</td>
+                    <td>Build first styled page</td>
+                    <td>Planned</td>
+                    <td><progress value="0" max="100"></progress> 0%</td>
+                </tr>
+                <tr>
+                    <td>Day 7</td>
+                    <td>Complete JavaScript basics</td>
+                    <td>Planned</td>
+                    <td><progress value="0" max="100"></progress> 0%</td>
+                </tr>
+                <tr>
+                    <td>Day 14</td>
+                    <td>Build a full project</td>
+                    <td>Planned</td>
+                    <td><progress value="0" max="100"></progress> 0%</td>
+                </tr>
+                <tr>
+                    <td>Day 30</td>
+                    <td>Deploy first app</td>
+                    <td>Planned</td>
+                    <td><progress value="0" max="100"></progress> 0%</td>
+                </tr>
+                <tr>
+                    <td>Day 50</td>
+                    <td>Learn a framework</td>
+                    <td>Planned</td>
+                    <td><progress value="0" max="100"></progress> 0%</td>
+                </tr>
+                <tr>
+                    <td>Day 100</td>
+                    <td>Full-stack project complete</td>
+                    <td>Planned</td>
+                    <td><progress value="0" max="100"></progress> 0%</td>
+                </tr>
+            </tbody>
+            <tfoot>
+                <tr>
+                    <td colspan="4">
+                        <small>Total goals: 8 | Completed: 0 | Remaining: 8</small>
+                    </td>
+                </tr>
+            </tfoot>
+        </table>
+
+        <h3>Current Skill Level</h3>
+        <p>HTML: <meter value="0.7" min="0" max="1" optimum="1">70%</meter></p>
+        <p>CSS: <meter value="0.1" min="0" max="1" optimum="1">10%</meter></p>
+        <p>JavaScript: <meter value="0.05" min="0" max="1" optimum="1">5%</meter></p>
+        <p>Backend: <meter value="0" min="0" max="1" optimum="1">0%</meter></p>
+    </section>
+
+    <hr>
+
+    <section id="form">
+        <h2>Join the Challenge - Register</h2>
+
+        <form action="#" method="post" enctype="multipart/form-data">
+            <fieldset>
+                <legend>Personal Information</legend>
+
+                <p>
+                    <label for="fullname">Full Name (required):</label><br>
+                    <input type="text" id="fullname" name="fullname" required minlength="3" maxlength="50" placeholder="John Doe" autofocus>
+                </p>
+
+                <p>
+                    <label for="email">Email (required):</label><br>
+                    <input type="email" id="email" name="email" required placeholder="john@example.com">
+                </p>
+
+                <p>
+                    <label for="password">Password (required):</label><br>
+                    <input type="password" id="password" name="password" required minlength="8" pattern="(?=.*\d)(?=.*[a-z])(?=.*[A-Z]).{8,}" title="Must contain at least one number, one uppercase and lowercase letter, and at least 8 characters">
+                    <small>Min 8 chars, 1 uppercase, 1 lowercase, 1 number</small>
+                </p>
+
+                <p>
+                    <label for="age">Age:</label><br>
+                    <input type="number" id="age" name="age" min="10" max="100" value="18">
+                </p>
+
+                <p>
+                    <label for="dob">Date of Birth:</label><br>
+                    <input type="date" id="dob" name="dob">
+                </p>
+            </fieldset>
+
+            <fieldset>
+                <legend>Your Goals</legend>
+
+                <p>
+                    <label for="goal">What is your main goal?</label><br>
+                    <select id="goal" name="goal" required>
+                        <option value="">-- Select a goal --</option>
+                        <optgroup label="Web Development">
+                            <option value="frontend">Frontend Developer</option>
+                            <option value="backend">Backend Developer</option>
+                            <option value="fullstack">Full-Stack Developer</option>
+                        </optgroup>
+                        <optgroup label="Other">
+                            <option value="design">UI/UX Design</option>
+                            <option value="data">Data Science</option>
+                            <option value="mobile">Mobile Development</option>
+                        </optgroup>
+                    </select>
+                </p>
+
+                <p>
+                    <label for="hours">Hours per day you can commit:</label><br>
+                    <input type="range" id="hours" name="hours" min="1" max="12" value="4" step="1">
+                    <output for="hours">4</output> hours/day
+                </p>
+
+                <p>
+                    <label>Tech interests (pick all that apply):</label><br>
+                    <input type="checkbox" id="html" name="tech" value="html" checked>
+                    <label for="html">HTML</label>
+                    <input type="checkbox" id="css" name="tech" value="css">
+                    <label for="css">CSS</label>
+                    <input type="checkbox" id="js" name="tech" value="javascript">
+                    <label for="js">JavaScript</label>
+                    <input type="checkbox" id="python" name="tech" value="python">
+                    <label for="python">Python</label>
+                </p>
+
+                <p>
+                    <label>Experience level:</label><br>
+                    <input type="radio" id="beginner" name="experience" value="beginner" checked>
+                    <label for="beginner">Beginner</label>
+                    <input type="radio" id="intermediate" name="experience" value="intermediate">
+                    <label for="intermediate">Intermediate</label>
+                    <input type="radio" id="advanced" name="experience" value="advanced">
+                    <label for="advanced">Advanced</label>
+                </p>
+
+                <p>
+                    <label for="portfolio">Portfolio URL:</label><br>
+                    <input type="url" id="portfolio" name="portfolio" placeholder="https://yoursite.com">
+                </p>
+
+                <p>
+                    <label for="avatar">Upload your photo:</label><br>
+                    <input type="file" id="avatar" name="avatar" accept="image/*">
+                </p>
+
+                <p>
+                    <label for="bio">Short bio:</label><br>
+                    <textarea id="bio" name="bio" rows="4" cols="50" maxlength="300" placeholder="Tell us about yourself..."></textarea>
+                    <br><small>Max 300 characters</small>
+                </p>
+
+                <p>
+                    <label for="fav-color">Favorite color:</label>
+                    <input type="color" id="fav-color" name="fav-color" value="#e94560">
+                </p>
+
+                <p>
+                    <label>
+                        <input type="checkbox" name="agree" required>
+                        I agree to the <a href="#terms">Terms and Conditions</a> (required)
+                    </label>
+                </p>
+            </fieldset>
+
+            <p>
+                <input type="submit" value="Register Now">
+                <input type="reset" value="Clear Form">
+            </p>
+        </form>
+    </section>
+
+    <hr>
+
+    <section id="schedule">
+        <h2>Weekly Schedule</h2>
+
+        <table border="1" cellpadding="8" cellspacing="0">
+            <caption><strong>Weekly Learning Plan</strong></caption>
+            <colgroup>
+                <col style="background-color: #f0f0f0;">
+                <col span="7">
+            </colgroup>
+            <thead>
+                <tr>
+                    <th>Time</th>
+                    <th>Mon</th>
+                    <th>Tue</th>
+                    <th>Wed</th>
+                    <th>Thu</th>
+                    <th>Fri</th>
+                    <th>Sat</th>
+                    <th>Sun</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <th scope="row">9:00 - 10:00</th>
+                    <td>HTML Practice</td>
+                    <td>CSS Basics</td>
+                    <td>HTML Practice</td>
+                    <td>CSS Basics</td>
+                    <td>Review</td>
+                    <td>Project Work</td>
+                    <td><em>Rest</em></td>
+                </tr>
+                <tr>
+                    <th scope="row">10:00 - 11:00</th>
+                    <td>CSS Basics</td>
+                    <td>JS Intro</td>
+                    <td>CSS Basics</td>
+                    <td>JS Intro</td>
+                    <td>Mini Project</td>
+                    <td>Project Work</td>
+                    <td><em>Rest</em></td>
+                </tr>
+                <tr>
+                    <th scope="row">11:00 - 12:00</th>
+                    <td>Reading</td>
+                    <td>Reading</td>
+                    <td>Reading</td>
+                    <td>Reading</td>
+                    <td>Reading</td>
+                    <td>Deploy</td>
+                    <td><em>Rest</em></td>
+                </tr>
+                <tr>
+                    <th scope="row">2:00 - 4:00</th>
+                    <td>Project</td>
+                    <td>Project</td>
+                    <td>Project</td>
+                    <td>Project</td>
+                    <td>Project</td>
+                    <td>Portfolio</td>
+                    <td>Plan Next Week</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <hr>
+
+    <section id="faq">
+        <h2>Frequently Asked Questions</h2>
+
+        <details>
+            <summary>Can you really build a project with only HTML?</summary>
+            <p>Yes! As you can see from this page, HTML alone has many powerful features like forms, tables, semantic elements, and interactive elements like <code>&lt;details&gt;</code> and <code>&lt;dialog&gt;</code>.</p>
+        </details>
+
+        <details>
+            <summary>What is the <code>&lt;dialog&gt;</code> element?</summary>
+            <p>The dialog element is a native HTML way to create modal dialogs without any JavaScript or CSS. Here is a demo:</p>
+            <p><a href="#demo-dialog">Open Dialog</a></p>
+        </details>
+
+        <details>
+            <summary>Why no CSS or JavaScript?</summary>
+            <p>To demonstrate the raw power of HTML and understand what it can do on its own before adding layers of styling and behavior.</p>
+        </details>
+
+        <details>
+            <summary>What should I learn on Day 2?</summary>
+            <p>Start with CSS! Learn selectors, the box model, flexbox, and grid. These will transform your plain HTML into beautiful designs.</p>
+        </details>
+    </section>
+
+    <hr>
+
+    <section>
+        <h2>Dialog Demo</h2>
+        <dialog id="demo-dialog">
+            <h3>Hello from a pure HTML Dialog!</h3>
+            <p>This modal was created using only the <code>&lt;dialog&gt;</code> HTML element. No CSS, no JavaScript!</p>
+            <p>It has a native close button provided by the browser.</p>
+            <form method="dialog">
+                <button>Close</button>
+            </form>
+        </dialog>
+        <p>
+            The <code>&lt;dialog&gt;</code> element is a native HTML way to show modals.
+            It requires the <code>open</code> attribute to display, or can be triggered via forms.
+        </p>
+    </section>
+
+    <hr>
+
+    <section>
+        <h2>Useful Resources</h2>
+        <ul>
+            <li><a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank" rel="noopener noreferrer">MDN HTML Reference</a></li>
+            <li><a href="https://www.w3.org/TR/html52/" target="_blank" rel="noopener noreferrer">HTML5 Specification</a></li>
+            <li><a href="https://htmlreference.io/" target="_blank" rel="noopener noreferrer">HTML Reference</a></li>
+            <li><a href="https://web.dev/learn/html/" target="_blank" rel="noopener noreferrer">web.dev HTML Course</a></li>
+        </ul>
+
+        <h3>Ordered Learning Path</h3>
+        <ol>
+            <li>HTML Document Structure</li>
+            <li>Text Elements (headings, paragraphs, lists)</li>
+            <li>Links and Images</li>
+            <li>Tables</li>
+            <li>Forms and Inputs</li>
+            <li>Semantic Elements</li>
+            <li>Audio and Video</li>
+            <li>Accessibility Basics</li>
+        </ol>
+    </section>
+
+    <hr>
+
+    <aside>
+        <h2>Notes</h2>
+        <p><small>
+            This page uses these HTML-only features:
+            <abbr title="HyperText Markup Language">HTML</abbr> semantic tags,
+            <code>&lt;details&gt;</code>/<code>&lt;summary&gt;</code>,
+            <code>&lt;dialog&gt;</code>,
+            <code>&lt;marquee&gt;</code>,
+            <code>&lt;progress&gt;</code>,
+            <code>&lt;meter&gt;</code>,
+            <code>&lt;figure&gt;</code>/<code>&lt;figcaption&gt;</code>,
+            <code>&lt;output&gt;</code>,
+            form validation (required, pattern, minlength, min, max),
+            <code>&lt;fieldset&gt;</code>/<code>&lt;legend&gt;</code>,
+            <code>&lt;optgroup&gt;</code>,
+            <code>&lt;colgroup&gt;</code>,
+            <code>&lt;del&gt;</code>/<code>&lt;ins&gt;</code>,
+            <code>&lt;mark&gt;</code>,
+            <code>&lt;abbr&gt;</code>,
+            <code>&lt;address&gt;</code>,
+            <code>&lt;time&gt;</code>,
+            <code>&lt;output&gt;</code>,
+            and more.
+        </small></p>
+    </aside>
+
+    <hr>
+
+    <footer>
+        <address>
+            Written by <a href="mailto:hello@example.com">Day 1 Developer</a>.<br>
+            Last updated: <time datetime="2026-08-25">August 25, 2026</time>.
+        </address>
+        <p><small>&copy; 2026 Day 1 Project. Built with 100% pure HTML.</small></p>
+    </footer>
+
+</body>
+</html>
